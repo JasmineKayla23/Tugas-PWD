@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Form Pembelian Barang</title>
+    <link rel="stylesheet" href="soal4_pembelian_status.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h2>FORM PEMBELIAN BARANG</h2>
+    <hr>
+    <form id="form">
+        <table class="form">
+            <tr>
+                <td><label for="barang">Nama Barang</label></td>
+                <td>
+                    <select id="barang" name="barang">
+                        <option>Monitor</option>
+                        <option>Keyboard</option>
+                        <option>Mouse</option>
+                        <option>Printer</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="jumlah">Jumlah</label></td>
+                <td><input type="number" id="jumlah" name="jumlah" class="lebar" min="1" step="1" required></td>
+            </tr>
+            <tr>
+                <td><label for="status">Status</label></td>
+                <td>
+                    <select id="status" name="role" required>
+                        <option value="">Pilih status</option>
+                        <option value="pelanggan">pelanggan</option>
+                        <option value="guest">guest</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="harga">Harga</label></td>
+                <td><input type="number" id="harga" name="harga" class="lebar" min="0" step="any" required></td>
+            </tr>
+            <tr>
+                <td><label for="total">Total</label></td>
+                <td><input type="text" id="total" class="lebar" readonly></td>
+            </tr>
+            <tr>
+                <td><label for="diskon">Diskon 10%</label></td>
+                <td><input type="text" id="diskon" class="lebar" readonly></td>
+            </tr>
+            <tr>
+                <td><label for="bayar">Bayar</label></td>
+                <td><input type="text" id="bayar" class="lebar" readonly></td>
+            </tr>
+        </table>
+        <hr>
+        <div class="tombol">
+            <button type="submit" id="proses">Proses</button>
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+    <p class="catatan">Pelanggan mendapat diskon 10%<br>Guest tidak mendapat diskon</p>
+</body>
+</html>

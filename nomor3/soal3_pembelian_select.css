@@ -1,0 +1,9 @@
+body{font-family:"Times New Roman",serif;max-width:680px;margin:20px auto;padding:0 12px;color:#000}
+hr{border:0;border-top:2px solid #666;margin:12px 0}
+h2{font-size:22px;font-weight:normal;text-align:center;margin:10px 0}
+table.form{margin:0 auto;border-collapse:collapse}
+table.form td{padding:3px 5px;font-size:18px;vertical-align:middle}
+input[type=text],select{border:1px solid #ddd;border-radius:3px;padding:4px;font-size:15px;font-family:Arial,sans-serif}
+.lebar{width:200px}
+.tombol{text-align:center;margin:20px 0}
+button,input[type=reset]{font-family:Arial,sans-serif;font-size:16px;padding:3px 14px;border:1px solid #888;border-radius:3px;background:linear-gradient(#f4f4f4,#d8d8d8);cursor:pointer}
