@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Program penjualan barang</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        font-family: "Times New Roman", Times, serif;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 1rem;
+      }
+
+      h1 {
+        text-align: center;
+        margin: 1rem 0;
+      }
+
+      .line-thin {
+        border: none;
+        border-top: 2px solid #808080;
+        margin: 1.5rem 0;
+      }
+
+      .line-thick {
+        border: none;
+        border-top: 5px solid #000;
+        margin: 0;
+      }
+
+      table {
+        margin: 0 auto;
+        border-collapse: separate;
+        border-spacing: 0 0.4rem;
+        font-size: 1.25rem;
+      }
+
+      td.label {
+        width: 210px;
+      }
+
+      td.colon {
+        width: 20px;
+      }
+
+      input[type="text"] {
+        height: 2rem;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        font-size: 1rem;
+      }
+
+      input.wide {
+        width: 280px;
+      }
+
+      input.short {
+        width: 135px;
+      }
+
+      .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        margin-bottom: 2rem;
+      }
+
+      .buttons button {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 1.1rem;
+        padding: 0.4rem 1.6rem;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>PROGRAM PENJUALAN BARANG</h1>
+      <hr class="line-thin" />
+
+      <form action="" id="form">
+        <table>
+          <tr>
+            <td class="label"><label for="nama_barang">Nama Barang</label></td>
+            <td class="colon">:</td>
+            <td>
+              <input
+                type="text"
+                id="nama_barang"
+                class="wide"
+                name="namaBarang"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td class="label"><label for="harga">Harga</label></td>
+            <td class="colon">:</td>
+            <td>
+              <input type="text" id="harga" class="short" name="hargaBarang" />
+            </td>
+          </tr>
+          <tr>
+            <td class="label"><label for="jumlah">Jumlah</label></td>
+            <td class="colon">:</td>
+            <td>
+              <input type="text" id="jumlah" class="short" name="jumlah" />
+            </td>
+          </tr>
+        </table>
+
+        <hr class="line-thick" />
+
+        <table>
+          <tr>
+            <td class="label"><label for="total">Total</label></td>
+            <td class="colon">:</td>
+            <td><input type="text" id="total" class="short" readonly /></td>
+          </tr>
+          <tr>
+            <td class="label"><label for="diskon">Diskon</label></td>
+            <td class="colon">:</td>
+            <td><input type="text" id="diskon" class="short" readonly /></td>
+          </tr>
+          <tr>
+            <td class="label"><label for="bayar">Bayar</label></td>
+            <td class="colon">:</td>
+            <td><input type="text" id="bayar" class="short" readonly /></td>
+          </tr>
+        </table>
+
+        <hr class="line-thin" />
+
+        <div class="buttons">
+          <button type="submit" id="proses">proses</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
