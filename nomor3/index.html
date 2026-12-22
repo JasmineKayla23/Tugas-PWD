@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Form Pembelian Barang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>FORM PEMBELIAN BARANG</h2>
+<hr>
+<form id="form">
+    <table class="form">
+        <tr>
+            <td>Nama Barang</td>
+            <td><select id="barang">
+                <option>Monitor</option>
+                <option>Keyboard</option>
+                <option>Mouse</option>
+                <option>Printer</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td>Jumlah</td>
+            <td><input type="text" id="jumlah" class="lebar"></td>
+        </tr>
+        <tr>
+            <td>Harga</td>
+            <td><input type="text" id="harga" class="lebar" ></td>
+        </tr>
+        <tr>
+            <td>Total</td>
+            <td><input type="text" id="total" class="lebar" readonly></td>
+        </tr>
+    </table>
+    <hr>
+    <div class="tombol">
+        <button type="submit" id="proses">proses</button>
+        <input type="reset" value="Reset">
+    </div>
+</form>
+<script src="script.js"></script>
+</body>
+</html>

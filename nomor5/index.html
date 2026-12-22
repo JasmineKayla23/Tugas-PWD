@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Program Penjualan Barang Elektronik</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>PROGRAM PENJUALAN BARANG ELEKTRONIK</h1>
+    <hr>
+    <form id="penjualan">
+      <div class="content">
+        <div class="fields">
+          <div class="row">
+            <label for="nama">Nama Barang</label><span>:</span>
+            <input id="nama" class="wide" type="text" required>
+          </div>
+          <div class="row">
+            <label for="harga">Harga</label><span>:</span>
+            <input id="harga" type="number" min="0" required>
+          </div>
+          <div class="row">
+            <label for="jumlah">Jumlah</label><span>:</span>
+            <input id="jumlah" type="number" min="1" step="1" required>
+          </div>
+          <div class="row accessory">
+            <span>Aksesoris</span><span>:</span>
+            <label><input type="checkbox" value="50000"> USB</label>
+          </div>
+          <div class="row accessory">
+            <span></span><span>:</span>
+            <label><input type="checkbox" value="120000"> Memory</label>
+          </div>
+          <div class="row accessory">
+            <span></span><span>:</span>
+            <label><input type="checkbox" value="40000"> Speaker</label>
+          </div>
+          <div class="row">
+            <label for="total">Total</label><span>:</span>
+            <input id="total" type="text" readonly>
+          </div>
+          <div class="row">
+            <label for="pajak">Pajak 10%</label><span>:</span>
+            <input id="pajak" type="text" readonly>
+          </div>
+          <div class="row">
+            <label for="bayar">Bayar</label><span>:</span>
+            <input id="bayar" type="text" readonly>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th>Aksesoris</th><th>Harga</th></tr></thead>
+          <tbody>
+            <tr><td>USB</td><td>50000</td></tr>
+            <tr><td>Memory</td><td>120000</td></tr>
+            <tr><td>Speaker</td><td>40000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <hr>
+      <div class="buttons">
+        <button type="submit">proses</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

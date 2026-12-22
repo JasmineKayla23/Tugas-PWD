@@ -1,0 +1,93 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f8f8f8;
+  color: #111;
+  font-family: "Times New Roman", Times, serif;
+}
+.container {
+  width: 92%;
+  max-width: 1100px;
+  margin: 27px auto 0;
+}
+h1 {
+  font-size: clamp(24px, 3.55vw, 40px);
+  margin: 0 0 20px 24px;
+}
+hr {
+  border: 0;
+  border-top: 3px solid #888;
+  margin: 0;
+}
+.content {
+  display: flex;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 23px 24px 22px 27.2%;
+}
+.fields { flex: 0 0 375px; }
+.row {
+  display: grid;
+  grid-template-columns: 144px 12px 1fr;
+  align-items: center;
+  min-height: 40px;
+  font-size: 26px;
+}
+.row input:not([type="checkbox"]) {
+  width: 108px;
+  height: 34px;
+  border: 2px solid #d4d8dc;
+  border-radius: 3px;
+  background: #fafafa;
+  font: 20px "Times New Roman", Times, serif;
+  padding: 2px 5px;
+}
+.row input.wide { width: 218px; }
+.accessory { min-height: 38px; }
+.accessory label { white-space: nowrap; }
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin: 0 3px 0 5px;
+  vertical-align: baseline;
+}
+table {
+  border-collapse: collapse;
+  width: 314px;
+  flex: 0 0 314px;
+  margin-top: 51px;
+  font: 22px Arial, Helvetica, sans-serif;
+}
+th, td {
+  text-align: left;
+  border: 2px solid #f8f8f8;
+  padding: 10px 12px;
+  width: 50%;
+}
+th { background: #4d80bd; color: white; }
+tbody tr:nth-child(odd) { background: #cdd6e4; }
+tbody tr:nth-child(even) { background: #e4e8ef; }
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+button {
+  font: 22px Arial, Helvetica, sans-serif;
+  padding: 3px 15px;
+  cursor: pointer;
+}
+@media (max-width: 950px) {
+  .content { padding-left: 8%; }
+  .fields { flex-basis: 360px; }
+}
+@media (max-width: 760px) {
+  .container { width: 94%; margin-top: 18px; }
+  h1 { margin-left: 0; }
+  .content { flex-wrap: wrap; padding: 18px 0; gap: 12px; }
+  .fields { flex: 1 1 340px; }
+  .row { grid-template-columns: 130px 12px 1fr; font-size: 23px; }
+  .row input.wide { width: min(218px, 100%); }
+  table { margin-top: 0; flex-basis: min(314px, 100%); }
+}

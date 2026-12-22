@@ -11,10 +11,10 @@ form.addEventListener("submit", (event) => {
   calculateTotal(jumlah, harga);
 });
 
-// function buat itung total
+// function buat hitung total
 
 const calculateTotal = (jumlah, harga) => {
   // hitung total rumus jumlah * harga
   const total = jumlah * harga;
-  document.getElementById("total").value = total;
+  document.getElementById("total").value = total.toFixed(2);
 };
