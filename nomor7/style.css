@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+
+body {
+    font-family: "Times New Roman", serif;
+    color: #000;
+    background: #fff;
+    margin: 0;
+    padding: 24px;
+}
+
+.layout {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 36px;
+    align-items: start;
+}
+
+h1, h2 { text-align: center; }
+h1 { font-size: 32px; margin: 0; }
+h2 { font-size: 22px; margin: 8px 0 28px; }
+.input-table, .identitas { margin: 0 auto; }
+table { border-collapse: collapse; }
+.kotak td, .kotak th { border: 1px solid #555; padding: 4px 6px; }
+.input-table input { width: 165px; max-width: 100%; }
+input, select, button { font-size: 15px; }
+input[type="text"], input[type="number"], select { padding: 3px; }
+hr { border: 0; border-top: 1px solid #555; margin: 12px 0; }
+.tombol { text-align: center; }
+button, input[type="reset"] { padding: 3px 12px; cursor: pointer; }
+.catatan { font-family: Arial, sans-serif; font-size: 20px; margin: 46px 0 24px; }
+.tarif { width: 100%; }
+.tarif th, .tarif td { text-align: left; padding: 7px; }
+.identitas td { padding: 2px 5px; }
+.rincian-title { font-size: 26px; margin: 30px 0 4px; }
+.rincian, .ringkasan { width: 100%; }
+.rincian th, .rincian td, .ringkasan td { text-align: left; padding: 2px 4px; }
+.ringkasan td:first-child { width: 75%; }
+
+@media (max-width: 800px) {
+    body { padding: 14px; }
+    .layout { grid-template-columns: 1fr; }
+}

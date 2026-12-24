@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tagihan Listrik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="layout">
+    <section class="input-panel">
+        <h2>Menghitung Biaya Tagihan Listrik<br>PLN BANDUNG</h2>
+        <form id="form">
+            <table class="kotak input-table">
+                <tr>
+                    <td><label for="nama">Nama Pelanggan</label></td>
+                    <td>: <input type="text" id="nama" required></td>
+                </tr>
+                <tr>
+                    <td><label for="kategori">Kategori</label></td>
+                    <td>: <select id="kategori">
+                        <option>Sosial</option>
+                        <option>Rumah</option>
+                        <option>Industri</option>
+                    </select></td>
+                </tr>
+                <tr>
+                    <td><label for="pemakaian">Jumlah Pemakaian Listrik</label></td>
+                    <td>: <input type="number" id="pemakaian" min="1" step="1" required></td>
+                </tr>
+            </table>
+            <hr>
+            <div class="tombol">
+                <button type="submit">proses</button>
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+        <p class="catatan"><b>Ketentuan:</b><br>Kategori terbagi menjadi 3 Kategori dengan ketentuan sebagai berikut:</p>
+        <table class="kotak tarif">
+            <tr>
+                <th>KATEGORI</th><th>ABODEMEN</th><th>TARIF PER-KWH</th><th>PAJAK</th>
+            </tr>
+            <tr><td>SOSIAL</td><td>10000</td><td>300</td><td>0%</td></tr>
+            <tr><td>RUMAH</td><td>30000</td><td>500</td><td>10%</td></tr>
+            <tr><td>INDUSTRI</td><td>50000</td><td>1000</td><td>30%</td></tr>
+        </table>
+    </section>
+    <section class="hasil" id="hasil" hidden>
+        <h1>TAGIHAN LISTRIK</h1>
+        <table class="kotak identitas">
+            <tr><td>Nama pelanggan</td><td>: <span id="h_nama"></span></td></tr>
+            <tr><td>Kategori</td><td>: <span id="h_kategori"></span></td></tr>
+            <tr><td>Jumlah Pemakaian</td><td>: <span id="h_pemakaian"></span></td></tr>
+        </table>
+        <h2 class="rincian-title">Rincian Tagihan</h2>
+        <table class="rincian" id="rincian">
+            <thead>
+            <tr><th>Jumlah</th><th>Tarif per KWH</th><th>Abodemen</th><th>SubTotal</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <hr>
+        <table class="ringkasan">
+            <tr><td>Subtotal</td><td id="h_subtotal"></td></tr>
+            <tr><td>Pajak</td><td id="h_pajak"></td></tr>
+            <tr><td>Bayar</td><td id="h_bayar"></td></tr>
+        </table>
+    </section>
+</main>
+<script src="scirpt.js"></script>
+</body>
+</html>

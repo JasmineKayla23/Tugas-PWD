@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Program Kredit Rumah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="layout">
+    <section class="input-panel">
+        <h1>PROGRAM KREDIT RUMAH</h1>
+        <hr>
+        <form id="form">
+            <div class="fields">
+                <label for="jenis">Type Rumah</label>
+                <select id="jenis">
+                    <option value="ALAMANDA">ALAMANDA</option>
+                    <option value="MAWAR">MAWAR</option>
+                </select>
+                <label for="lama">Lama Kredit</label>
+                <input type="number" id="lama" min="1" step="1" required>
+            </div>
+            <hr>
+            <div class="buttons">
+                <button type="submit">proses</button>
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+        <div class="notes">
+            <b>Harga Rumah</b><br>
+            Type Alamanda 120.000.000<br>
+            Type Mawar 130.000.000<br>
+            Uang muka sebesar 20% dari total harga rumah
+        </div>
+    </section>
+    <section class="hasil" id="hasil" hidden>
+        <h2>PROGRAM KREDIT RUMAH</h2>
+        <div class="detail">
+            <span>Type Rumah</span><span>=</span><span id="h_jenis"></span>
+            <span>Harga Rumah</span><span>=</span><span id="h_harga"></span>
+            <span>uang Muka</span><span>=</span><span id="h_muka"></span>
+            <span>Sisa</span><span>=</span><span id="h_sisa"></span>
+            <span>Lama Kredit</span><span>=</span><span id="h_lama"></span>
+            <span>Angsuran</span><span>=</span><span id="h_angsuran"></span>
+        </div>
+        <table>
+            <thead><tr><th>Bulan</th><th>Angsuran</th><th>Sisa</th></tr></thead>
+            <tbody id="jadwal"></tbody>
+        </table>
+    </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

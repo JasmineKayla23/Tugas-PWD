@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Penjualan Motor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>PROGRAM PENJUALAN MOTOR</h1>
+<hr>
+<form class="layout" id="form">
+    <div>
+        <table class="form">
+            <tr>
+                <td>Merk Motor</td>
+                <td>
+                    <select id="merk" name="brand">
+                        <option value="15000000">HONDA</option>
+                        <option value="14000000">YAMAHA</option>
+                        <option value="13000000">SUZUKI</option>
+                    </select></td>
+            </tr>
+            <tr>
+                <td>Aksesoris</td>
+                <td>
+                    <label><input type="checkbox" id="velg" value="450000"> Velg Racing</label><br>
+                    <label><input type="checkbox" id="helm" value="250000"> Helm</label><br>
+                    <label><input type="checkbox" id="jaket" value="300000"> Jaket</label></td>
+            </tr>
+            <tr>
+                <td>Cara Pembayaran</td>
+                <td>
+                    <label><input type="radio" name="bayar" value="tunai" required> Tunai</label><br>
+                    <label><input type="radio" name="bayar" value="kredit"> Kredit</label></td>
+            </tr>
+            <tr>
+                <td>Harga</td>
+                <td><input type="text" id="harga" class="lebar" readonly></td>
+            </tr>
+            <tr>
+                <td>Bunga/Diskon</td>
+                <td><input type="text" id="bungadiskon" class="lebar" readonly></td>
+            </tr>
+            <tr>
+                <td>Total</td>
+                <td><input type="text" id="total" class="lebar" readonly></td>
+            </tr>
+        </table>
+        <hr>
+        <div class="tombol">
+            <button type="submit" id="proses">proses</button>
+            <input type="reset" value="Reset">
+        </div>
+    </div>
+    <div>
+        <table class="data">
+            <tr>
+                <th>Merk Motor</th>
+                <th>Harga</th>
+            </tr>
+            <tr>
+                <td>Honda</td>
+                <td>15000000</td>
+            </tr>
+            <tr>
+                <td>Yamaha</td>
+                <td>14000000</td>
+            </tr>
+            <tr>
+                <td>Suzuki</td>
+                <td>13000000</td>
+            </tr>
+        </table>
+        <br>
+        <table class="data">
+            <tr>
+                <th>Aksesoris</th>
+                <th>Harga</th>
+            </tr>
+            <tr>
+                <td>Velg</td>
+                <td>450000</td>
+            </tr>
+            <tr>
+                <td>Helm</td>
+                <td>250000</td>
+            </tr>
+            <tr>
+                <td>Jaket</td>
+                <td>300000</td>
+            </tr>
+        </table>
+    </div>
+</form>
+<p class="catatan">Jika Membayar Secara Tunai akan Mendapat Diskon 10%,<br>jika membayar secara kredit akan kena bunga
+    15%</p>
+<script src="script.js"></script>
+</body>
+</html>

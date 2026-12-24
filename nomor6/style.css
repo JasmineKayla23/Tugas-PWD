@@ -1,0 +1,100 @@
+body {
+    font-family: "Times New Roman", serif;
+    max-width: 680px;
+    margin: 20px auto;
+    padding: 0 12px;
+    color: #000
+}
+
+hr {
+    border: 0;
+    border-top: 2px solid #666;
+    margin: 12px 0
+}
+
+h1 {
+    font-size: 32px;
+    text-align: center;
+    margin: 10px 0
+}
+
+table.form {
+    margin: 0 auto;
+    border-collapse: collapse
+}
+
+table.form td {
+    padding: 3px 5px;
+    font-size: 18px;
+    vertical-align: middle
+}
+
+input[type=text], select {
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding: 4px;
+    font-size: 15px;
+    font-family: Arial, sans-serif
+}
+
+.lebar {
+    width: 200px
+}
+
+.tombol {
+    text-align: center;
+    margin: 20px 0
+}
+
+button, input[type=reset] {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    padding: 3px 14px;
+    border: 1px solid #888;
+    border-radius: 3px;
+    background: linear-gradient(#f4f4f4, #d8d8d8);
+    cursor: pointer
+}
+
+.layout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    flex-wrap: wrap
+}
+
+.layout > div {
+    flex: 1 1 300px
+}
+
+table.data {
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 15px
+}
+
+table.data th {
+    background: #4f81bd;
+    color: #fff;
+    text-align: left
+}
+
+table.data th, table.data td {
+    padding: 5px 12px;
+    border: 1px solid #fff
+}
+
+table.data tr:nth-child(odd) td {
+    background: #d0d8e8
+}
+
+table.data tr:nth-child(even) td {
+    background: #e9edf4
+}
+
+.catatan {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 20px auto;
+    width: fit-content
+}
